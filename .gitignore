@@ -1,0 +1,18 @@
+**/Annotations/**
+**/Annotations-backup/**
+**.png
+**.jpg
+**.jpeg
+**.gif
+**.bmp
+**.tiff
+**.ico
+**.webp
+**.svg
+**.pdf
+**.docx
+**.xml
+Datasets/*
+**/checkpoints/**
+**/output/**
+**/output_flir/** /*
